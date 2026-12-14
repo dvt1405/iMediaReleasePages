@@ -9,6 +9,10 @@ seg-000.ts
 seg-001.ts
 #EXTINF:4.000000,
 seg-002.ts
-#EXTINF:1.966667,
+#EXTINF:4.000000,
 seg-003.ts
+#EXTINF:4.000000,
+seg-004.ts
+#EXTINF:0.966667,
+seg-005.ts
 #EXT-X-ENDLIST
